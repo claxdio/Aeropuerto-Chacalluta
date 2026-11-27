@@ -1,12 +1,9 @@
-"""Bloqueo por clave: las funciones que usan la misma clave se ejecutan de a una.
-Claves distintas pueden ejecutarse a la vez.
-
-OJO con el interbloqueo (deadlock): si una operacion necesita varias claves y dos operaciones las piden
-en distinto orden ([a, b] y [b, a]), cada una puede quedarse esperando a la otra para siempre."""
+"""Bloqueo por clave para coordinar operaciones concurrentes."""
 import threading
+from contextlib import ExitStack
 
 _candados = {}
-_maestro = threading.Lock()   # protege el diccionario _candados mientras se crean candados nuevos
+_maestro = threading.Lock()
 
 
 def _candado(clave):
@@ -17,9 +14,8 @@ def _candado(clave):
 
 
 def con_bloqueos(claves, funcion):
-    """Toma TODAS las claves de la lista y recien ahi ejecuta funcion(). Devuelve lo que ella devuelva.
-    Dos llamadas con claves en distinto orden no deben quedarse trabadas entre si."""
-    # 1. Quita claves repetidas y ordenalas (el orden fijo evita el interbloqueo).
-    # 2. Toma el candado de cada clave en ese orden (con _candado(clave)) y ejecuta funcion().
-    # 3. Suelta los candados al terminar, aunque funcion() lance un error (try/finally).
-    raise NotImplementedError('TODO: completa esta funcion')
+    """Ejecuta la función con todas sus claves bloqueadas en un orden fijo."""
+    with ExitStack() as bloqueos:
+        for clave in sorted(set(claves)):
+            bloqueos.enter_context(_candado(clave))
+        return funcion()
