@@ -1,4 +1,10 @@
-"""NO EDITAR. Lee config.json (el contrato y los parametros de TU proyecto) y deja a mano atajos."""
+"""
+Todos los scripts importan cfg.py, 
+que lee ese JSON y expone constantes y funciones (URL_GATEWAY,
+ URL_ORQUESTADOR, url(i), ruta(i, accion)) 
+ para que nadie tenga puertos o rutas escritos en duro
+
+NO EDITAR. Lee config.json (el contrato y los parametros de TU proyecto) y deja a mano atajos."""
 import json
 import os
 

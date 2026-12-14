@@ -1,4 +1,10 @@
-"""NO EDITAR. Mini servidor web con la biblioteca estandar de Python.
+"""
+mini.py: Es el motor HTTP y WebSocket compartido. 
+Todos los servidores (balanceador.py, gateway.py, 
+orquestador.py y servicio.py) crean una instancia de App 
+y usan llamar_servicio() para comunicarse entre sí por REST.
+
+NO EDITAR. Mini servidor web con la biblioteca estandar de Python.
 
 Da lo justo para el proyecto:
   * rutas REST que reciben una Solicitud y devuelven (codigo, cuerpo_json)

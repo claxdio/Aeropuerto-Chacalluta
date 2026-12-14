@@ -13,6 +13,7 @@ almacen = Almacen(S['bd'], S['id'])
 
 
 def reservar(op, recursos):
+    ### NUEVO AGREGADO
     def ejecutar():
         registro = almacen.leer_op(op)
         if registro is None:
@@ -34,9 +35,11 @@ def reservar(op, recursos):
 
     claves = ['op:' + op] + ['recurso:' + r for r in recursos]
     return con_bloqueos(claves, ejecutar)
+    ### FIN NUEVO AGREGADO
 
 
 def liberar(op, recursos):
+    ### NUEVO AGREGADO
     def ejecutar():
         registro = almacen.leer_op(op)
         if registro is None:
@@ -57,9 +60,11 @@ def liberar(op, recursos):
         return 200, {'estado': 'LIBERADO'}
 
     return con_bloqueos(['op:' + op], ejecutar)
+    ### FIN NUEVO AGREGADO
 
 
 def emitir(op, recursos):
+    ### NUEVO AGREGADO
     def ejecutar():
         registro = almacen.leer_op(op)
         if registro and registro['estado'] == 'LIBERADO':
@@ -70,9 +75,11 @@ def emitir(op, recursos):
         return 200, {'estado': 'EMITIDO'}
 
     return con_bloqueos(['op:' + op], ejecutar)
+    ### FIN NUEVO AGREGADO
 
 
 def notificar(op, recursos):
+    ### NUEVO AGREGADO
     def ejecutar():
         registro = almacen.leer_op(op)
         if not registro or registro['estado'] != 'NOTIFICADO':
@@ -81,6 +88,7 @@ def notificar(op, recursos):
         return 200, {'estado': 'NOTIFICADO'}
 
     return con_bloqueos(['op:' + op], ejecutar)
+    ### FIN NUEVO AGREGADO
 
 
 def _registrar(accion, funcion):

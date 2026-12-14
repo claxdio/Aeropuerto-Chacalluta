@@ -2,6 +2,7 @@
 import threading
 from contextlib import ExitStack
 
+### NUEVO AGREGADO
 _candados = {}
 _maestro = threading.Lock()
 
@@ -19,3 +20,4 @@ def con_bloqueos(claves, funcion):
         for clave in sorted(set(claves)):
             bloqueos.enter_context(_candado(clave))
         return funcion()
+### FIN NUEVO AGREGADO

@@ -1,0 +1,410 @@
+{"tipo": "inicio", "op": "op-e8d23ef2", "solicitante": "prueba", "recursos": ["r-d0fa2242", "r-d375a9b1", "r-7b9c565d"], "seq": 1, "t": 1797215428.7922409}
+{"tipo": "paso_intento", "op": "op-e8d23ef2", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 2, "t": 1797215428.799736}
+{"tipo": "paso_ok", "op": "op-e8d23ef2", "paso": 0, "nombre": "bloquear la puerta", "seq": 3, "t": 1797215428.8839743}
+{"tipo": "paso_intento", "op": "op-e8d23ef2", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 4, "t": 1797215428.8889494}
+{"tipo": "paso_ok", "op": "op-e8d23ef2", "paso": 1, "nombre": "bloquear el mesón", "seq": 5, "t": 1797215428.951967}
+{"tipo": "paso_intento", "op": "op-e8d23ef2", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 6, "t": 1797215428.9565656}
+{"tipo": "paso_ok", "op": "op-e8d23ef2", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 7, "t": 1797215429.025647}
+{"tipo": "paso_intento", "op": "op-e8d23ef2", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 8, "t": 1797215429.029412}
+{"tipo": "paso_ok", "op": "op-e8d23ef2", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 9, "t": 1797215429.070264}
+{"tipo": "paso_intento", "op": "op-e8d23ef2", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 10, "t": 1797215429.0736637}
+{"tipo": "paso_ok", "op": "op-e8d23ef2", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 11, "t": 1797215429.1105506}
+{"tipo": "fin", "op": "op-e8d23ef2", "estado": "COMPLETADA", "seq": 12, "t": 1797215429.1125836}
+{"tipo": "inicio", "op": "op-f6a037cb", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 13, "t": 1797215429.603527}
+{"tipo": "inicio", "op": "op-503c4f68", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 14, "t": 1797215429.609909}
+{"tipo": "inicio", "op": "op-e75b229e", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 15, "t": 1797215429.6165109}
+{"tipo": "inicio", "op": "op-a498b4c5", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 16, "t": 1797215429.6215773}
+{"tipo": "paso_intento", "op": "op-f6a037cb", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 17, "t": 1797215429.6247277}
+{"tipo": "inicio", "op": "op-258e5ff2", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 18, "t": 1797215429.6286938}
+{"tipo": "inicio", "op": "op-af3862b8", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 19, "t": 1797215429.6318133}
+{"tipo": "inicio", "op": "op-0350c4e0", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 20, "t": 1797215429.6347613}
+{"tipo": "inicio", "op": "op-52dbf790", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 21, "t": 1797215429.6376092}
+{"tipo": "paso_intento", "op": "op-503c4f68", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 22, "t": 1797215429.641077}
+{"tipo": "inicio", "op": "op-becde70f", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 23, "t": 1797215429.6442606}
+{"tipo": "inicio", "op": "op-5921f004", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 24, "t": 1797215429.647037}
+{"tipo": "inicio", "op": "op-aae84c1d", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 25, "t": 1797215429.649837}
+{"tipo": "paso_intento", "op": "op-e75b229e", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 26, "t": 1797215429.6528773}
+{"tipo": "paso_intento", "op": "op-a498b4c5", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 27, "t": 1797215429.6572347}
+{"tipo": "paso_intento", "op": "op-258e5ff2", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 28, "t": 1797215429.6609454}
+{"tipo": "paso_intento", "op": "op-af3862b8", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 29, "t": 1797215429.664468}
+{"tipo": "paso_intento", "op": "op-0350c4e0", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 30, "t": 1797215429.6674025}
+{"tipo": "paso_intento", "op": "op-52dbf790", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 31, "t": 1797215429.6708393}
+{"tipo": "inicio", "op": "op-db46a0f9", "solicitante": "prueba", "recursos": ["r-a2be959b", "r-283605a8", "r-20202576"], "seq": 32, "t": 1797215429.6745381}
+{"tipo": "paso_intento", "op": "op-becde70f", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 33, "t": 1797215429.6778474}
+{"tipo": "paso_intento", "op": "op-5921f004", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 34, "t": 1797215429.6818082}
+{"tipo": "paso_intento", "op": "op-aae84c1d", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 35, "t": 1797215429.685296}
+{"tipo": "paso_intento", "op": "op-db46a0f9", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 36, "t": 1797215429.6881034}
+{"tipo": "paso_ok", "op": "op-f6a037cb", "paso": 0, "nombre": "bloquear la puerta", "seq": 37, "t": 1797215429.6906042}
+{"tipo": "paso_intento", "op": "op-f6a037cb", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 38, "t": 1797215429.693131}
+{"tipo": "paso_ok", "op": "op-503c4f68", "paso": 0, "nombre": "bloquear la puerta", "seq": 39, "t": 1797215429.725497}
+{"tipo": "paso_intento", "op": "op-503c4f68", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 40, "t": 1797215429.7295406}
+{"tipo": "paso_ok", "op": "op-f6a037cb", "paso": 1, "nombre": "bloquear el mesón", "seq": 41, "t": 1797215429.7604403}
+{"tipo": "paso_intento", "op": "op-f6a037cb", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 42, "t": 1797215429.7648728}
+{"tipo": "paso_ok", "op": "op-e75b229e", "paso": 0, "nombre": "bloquear la puerta", "seq": 43, "t": 1797215429.7779472}
+{"tipo": "paso_intento", "op": "op-e75b229e", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 44, "t": 1797215429.7812123}
+{"tipo": "paso_ok", "op": "op-503c4f68", "paso": 1, "nombre": "bloquear el mesón", "seq": 45, "t": 1797215429.7970796}
+{"tipo": "paso_intento", "op": "op-503c4f68", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 46, "t": 1797215429.799861}
+{"tipo": "paso_fallo", "op": "op-a498b4c5", "paso": 0, "nombre": "bloquear la puerta", "motivo": "RECHAZO", "incierto": false, "seq": 47, "t": 1797215429.8077285}
+{"tipo": "fin", "op": "op-a498b4c5", "estado": "RECHAZADA", "seq": 48, "t": 1797215429.8100731}
+{"tipo": "paso_ok", "op": "op-f6a037cb", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 49, "t": 1797215429.820422}
+{"tipo": "paso_intento", "op": "op-f6a037cb", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 50, "t": 1797215429.8229587}
+{"tipo": "paso_ok", "op": "op-e75b229e", "paso": 1, "nombre": "bloquear el mesón", "seq": 51, "t": 1797215429.8321214}
+{"tipo": "paso_intento", "op": "op-e75b229e", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 52, "t": 1797215429.8348143}
+{"tipo": "paso_fallo", "op": "op-af3862b8", "paso": 0, "nombre": "bloquear la puerta", "motivo": "RECHAZO", "incierto": false, "seq": 53, "t": 1797215429.8372972}
+{"tipo": "fin", "op": "op-af3862b8", "estado": "RECHAZADA", "seq": 54, "t": 1797215429.839301}
+{"tipo": "paso_ok", "op": "op-f6a037cb", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 55, "t": 1797215429.8454604}
+{"tipo": "paso_intento", "op": "op-f6a037cb", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 56, "t": 1797215429.847721}
+{"tipo": "paso_fallo", "op": "op-0350c4e0", "paso": 0, "nombre": "bloquear la puerta", "motivo": "RECHAZO", "incierto": false, "seq": 57, "t": 1797215429.8625731}
+{"tipo": "fin", "op": "op-0350c4e0", "estado": "RECHAZADA", "seq": 58, "t": 1797215429.8655558}
+{"tipo": "paso_ok", "op": "op-f6a037cb", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 59, "t": 1797215429.8675685}
+{"tipo": "paso_ok", "op": "op-503c4f68", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 60, "t": 1797215429.869592}
+{"tipo": "fin", "op": "op-f6a037cb", "estado": "COMPLETADA", "seq": 61, "t": 1797215429.8716452}
+{"tipo": "paso_intento", "op": "op-503c4f68", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 62, "t": 1797215429.8738847}
+{"tipo": "paso_fallo", "op": "op-52dbf790", "paso": 0, "nombre": "bloquear la puerta", "motivo": "RECHAZO", "incierto": false, "seq": 63, "t": 1797215429.8913975}
+{"tipo": "fin", "op": "op-52dbf790", "estado": "RECHAZADA", "seq": 64, "t": 1797215429.893781}
+{"tipo": "paso_ok", "op": "op-503c4f68", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 65, "t": 1797215429.8988261}
+{"tipo": "paso_intento", "op": "op-503c4f68", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 66, "t": 1797215429.9011953}
+{"tipo": "paso_ok", "op": "op-e75b229e", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 67, "t": 1797215429.9111452}
+{"tipo": "paso_intento", "op": "op-e75b229e", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 68, "t": 1797215429.913262}
+{"tipo": "paso_ok", "op": "op-503c4f68", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 69, "t": 1797215429.9200633}
+{"tipo": "fin", "op": "op-503c4f68", "estado": "COMPLETADA", "seq": 70, "t": 1797215429.9231806}
+{"tipo": "paso_fallo", "op": "op-becde70f", "paso": 0, "nombre": "bloquear la puerta", "motivo": "RECHAZO", "incierto": false, "seq": 71, "t": 1797215429.9253597}
+{"tipo": "fin", "op": "op-becde70f", "estado": "RECHAZADA", "seq": 72, "t": 1797215429.927584}
+{"tipo": "paso_ok", "op": "op-e75b229e", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 73, "t": 1797215429.9360785}
+{"tipo": "paso_intento", "op": "op-e75b229e", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 74, "t": 1797215429.938037}
+{"tipo": "paso_fallo", "op": "op-5921f004", "paso": 0, "nombre": "bloquear la puerta", "motivo": "RECHAZO", "incierto": false, "seq": 75, "t": 1797215429.948721}
+{"tipo": "fin", "op": "op-5921f004", "estado": "RECHAZADA", "seq": 76, "t": 1797215429.9506128}
+{"tipo": "paso_ok", "op": "op-e75b229e", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 77, "t": 1797215429.95407}
+{"tipo": "fin", "op": "op-e75b229e", "estado": "COMPLETADA", "seq": 78, "t": 1797215429.9578555}
+{"tipo": "paso_fallo", "op": "op-258e5ff2", "paso": 0, "nombre": "bloquear la puerta", "motivo": "RECHAZO", "incierto": false, "seq": 79, "t": 1797215429.9757795}
+{"tipo": "fin", "op": "op-258e5ff2", "estado": "RECHAZADA", "seq": 80, "t": 1797215429.9780834}
+{"tipo": "paso_fallo", "op": "op-aae84c1d", "paso": 0, "nombre": "bloquear la puerta", "motivo": "RECHAZO", "incierto": false, "seq": 81, "t": 1797215430.0064156}
+{"tipo": "fin", "op": "op-aae84c1d", "estado": "RECHAZADA", "seq": 82, "t": 1797215430.009535}
+{"tipo": "paso_fallo", "op": "op-db46a0f9", "paso": 0, "nombre": "bloquear la puerta", "motivo": "RECHAZO", "incierto": false, "seq": 83, "t": 1797215430.037486}
+{"tipo": "fin", "op": "op-db46a0f9", "estado": "RECHAZADA", "seq": 84, "t": 1797215430.041812}
+{"tipo": "inicio", "op": "op-aaa732e3", "solicitante": "prueba", "recursos": ["r-1aedf5bf", "r-99bc5569", "r-22586893"], "seq": 85, "t": 1797215431.0480356}
+{"tipo": "paso_intento", "op": "op-aaa732e3", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 86, "t": 1797215431.0534587}
+{"tipo": "paso_fallo", "op": "op-aaa732e3", "paso": 0, "nombre": "bloquear la puerta", "motivo": "RECHAZO", "incierto": false, "seq": 87, "t": 1797215431.0930405}
+{"tipo": "fin", "op": "op-aaa732e3", "estado": "RECHAZADA", "seq": 88, "t": 1797215431.0968106}
+{"tipo": "inicio", "op": "op-36c138be", "solicitante": "prueba", "recursos": ["r-8be5dbad", "r-1f488c37", "r-72d871b5"], "seq": 89, "t": 1797215431.507807}
+{"tipo": "paso_intento", "op": "op-36c138be", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 90, "t": 1797215431.5116334}
+{"tipo": "paso_ok", "op": "op-36c138be", "paso": 0, "nombre": "bloquear la puerta", "seq": 91, "t": 1797215431.5693622}
+{"tipo": "paso_intento", "op": "op-36c138be", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 92, "t": 1797215431.572577}
+{"tipo": "paso_ok", "op": "op-36c138be", "paso": 1, "nombre": "bloquear el mesón", "seq": 93, "t": 1797215431.6170123}
+{"tipo": "paso_intento", "op": "op-36c138be", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 94, "t": 1797215431.6202867}
+{"tipo": "paso_fallo", "op": "op-36c138be", "paso": 2, "nombre": "bloquear el bus de pista", "motivo": "RECHAZO", "incierto": false, "seq": 95, "t": 1797215431.653263}
+{"tipo": "comp_ok", "op": "op-36c138be", "paso": 1, "nombre": "bloquear el mesón", "seq": 96, "t": 1797215431.6986735}
+{"tipo": "comp_ok", "op": "op-36c138be", "paso": 0, "nombre": "bloquear la puerta", "seq": 97, "t": 1797215431.7565985}
+{"tipo": "fin", "op": "op-36c138be", "estado": "COMPENSADA", "seq": 98, "t": 1797215431.759918}
+{"tipo": "inicio", "op": "op-cfd0701e", "solicitante": "prueba", "recursos": ["r-644a7a49", "r-e63a15fd", "r-f6e22f42"], "seq": 99, "t": 1797215431.9510372}
+{"tipo": "paso_intento", "op": "op-cfd0701e", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 100, "t": 1797215431.954977}
+{"tipo": "paso_ok", "op": "op-cfd0701e", "paso": 0, "nombre": "bloquear la puerta", "seq": 101, "t": 1797215432.0310888}
+{"tipo": "paso_intento", "op": "op-cfd0701e", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 102, "t": 1797215432.0353844}
+{"tipo": "paso_ok", "op": "op-cfd0701e", "paso": 1, "nombre": "bloquear el mesón", "seq": 103, "t": 1797215432.0990014}
+{"tipo": "paso_intento", "op": "op-cfd0701e", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 104, "t": 1797215432.103242}
+{"tipo": "paso_ok", "op": "op-cfd0701e", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 105, "t": 1797215432.1565459}
+{"tipo": "paso_intento", "op": "op-cfd0701e", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 106, "t": 1797215432.1591659}
+{"tipo": "paso_fallo", "op": "op-cfd0701e", "paso": 3, "nombre": "confirmar la operación (pivote)", "motivo": "RECHAZO", "incierto": false, "seq": 107, "t": 1797215432.1855235}
+{"tipo": "comp_ok", "op": "op-cfd0701e", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 108, "t": 1797215432.2666125}
+{"tipo": "comp_ok", "op": "op-cfd0701e", "paso": 1, "nombre": "bloquear el mesón", "seq": 109, "t": 1797215432.3324387}
+{"tipo": "comp_ok", "op": "op-cfd0701e", "paso": 0, "nombre": "bloquear la puerta", "seq": 110, "t": 1797215432.3898816}
+{"tipo": "fin", "op": "op-cfd0701e", "estado": "COMPENSADA", "seq": 111, "t": 1797215432.3934307}
+{"tipo": "inicio", "op": "op-2bb6e551", "solicitante": "prueba", "recursos": ["r-98af5e28", "r-1f89c84a", "r-71e9b61d"], "seq": 112, "t": 1797215432.651194}
+{"tipo": "paso_intento", "op": "op-2bb6e551", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 113, "t": 1797215432.655568}
+{"tipo": "paso_ok", "op": "op-2bb6e551", "paso": 0, "nombre": "bloquear la puerta", "seq": 114, "t": 1797215432.7327871}
+{"tipo": "paso_intento", "op": "op-2bb6e551", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 115, "t": 1797215432.7369757}
+{"tipo": "paso_ok", "op": "op-2bb6e551", "paso": 1, "nombre": "bloquear el mesón", "seq": 116, "t": 1797215432.7819324}
+{"tipo": "paso_intento", "op": "op-2bb6e551", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 117, "t": 1797215432.7855551}
+{"tipo": "paso_ok", "op": "op-2bb6e551", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 118, "t": 1797215432.8518713}
+{"tipo": "paso_intento", "op": "op-2bb6e551", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 119, "t": 1797215432.8556626}
+{"tipo": "paso_ok", "op": "op-2bb6e551", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 120, "t": 1797215432.8820405}
+{"tipo": "paso_intento", "op": "op-2bb6e551", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 121, "t": 1797215432.8857799}
+{"tipo": "paso_intento", "op": "op-2bb6e551", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 2, "seq": 122, "t": 1797215433.2016823}
+{"tipo": "paso_intento", "op": "op-2bb6e551", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 3, "seq": 123, "t": 1797215433.5291061}
+{"tipo": "paso_ok", "op": "op-2bb6e551", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 124, "t": 1797215433.5550282}
+{"tipo": "fin", "op": "op-2bb6e551", "estado": "COMPLETADA", "seq": 125, "t": 1797215433.558593}
+{"tipo": "inicio", "op": "op-190cb531", "solicitante": "prueba", "recursos": ["r-c57b23f0", "r-8ff35a1e", "r-022e1045"], "seq": 126, "t": 1797215433.7612622}
+{"tipo": "paso_intento", "op": "op-190cb531", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 127, "t": 1797215433.765713}
+{"tipo": "paso_ok", "op": "op-190cb531", "paso": 0, "nombre": "bloquear la puerta", "seq": 128, "t": 1797215433.819633}
+{"tipo": "paso_intento", "op": "op-190cb531", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 129, "t": 1797215433.8215277}
+{"tipo": "paso_fallo", "op": "op-190cb531", "paso": 1, "nombre": "bloquear el mesón", "motivo": "SIN_RESPUESTA", "incierto": true, "seq": 130, "t": 1797215435.8553917}
+{"tipo": "comp_ok", "op": "op-190cb531", "paso": 1, "nombre": "bloquear el mesón", "seq": 131, "t": 1797215435.8867874}
+{"tipo": "comp_ok", "op": "op-190cb531", "paso": 0, "nombre": "bloquear la puerta", "seq": 132, "t": 1797215435.942862}
+{"tipo": "fin", "op": "op-190cb531", "estado": "COMPENSADA", "seq": 133, "t": 1797215435.9460752}
+{"tipo": "inicio", "op": "op-514dcb07", "solicitante": "prueba", "recursos": ["r-f8ae277d", "r-732e9c59", "r-fa6218c8"], "seq": 134, "t": 1797215442.134269}
+{"tipo": "paso_intento", "op": "op-514dcb07", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 135, "t": 1797215442.138888}
+{"tipo": "paso_ok", "op": "op-514dcb07", "paso": 0, "nombre": "bloquear la puerta", "seq": 136, "t": 1797215442.194207}
+{"tipo": "paso_intento", "op": "op-514dcb07", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 137, "t": 1797215442.1979496}
+{"tipo": "paso_ok", "op": "op-514dcb07", "paso": 1, "nombre": "bloquear el mesón", "seq": 138, "t": 1797215442.2663589}
+{"tipo": "paso_intento", "op": "op-514dcb07", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 139, "t": 1797215442.270278}
+{"tipo": "paso_ok", "op": "op-514dcb07", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 140, "t": 1797215442.3232234}
+{"tipo": "paso_intento", "op": "op-514dcb07", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 141, "t": 1797215442.3260818}
+{"tipo": "paso_ok", "op": "op-514dcb07", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 142, "t": 1797215442.369958}
+{"tipo": "paso_intento", "op": "op-514dcb07", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 143, "t": 1797215442.3738675}
+{"tipo": "paso_ok", "op": "op-514dcb07", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 144, "t": 1797215442.412192}
+{"tipo": "fin", "op": "op-514dcb07", "estado": "COMPLETADA", "seq": 145, "t": 1797215442.416697}
+{"tipo": "inicio", "op": "op-de5ead73", "solicitante": "prueba", "recursos": ["r-addd1ce8", "r-913d805c", "r-77ca23e5"], "seq": 146, "t": 1797215442.460163}
+{"tipo": "paso_intento", "op": "op-de5ead73", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 147, "t": 1797215442.4650834}
+{"tipo": "paso_ok", "op": "op-de5ead73", "paso": 0, "nombre": "bloquear la puerta", "seq": 148, "t": 1797215442.5210974}
+{"tipo": "paso_intento", "op": "op-de5ead73", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 149, "t": 1797215442.5252008}
+{"tipo": "paso_ok", "op": "op-de5ead73", "paso": 1, "nombre": "bloquear el mesón", "seq": 150, "t": 1797215442.5953333}
+{"tipo": "paso_intento", "op": "op-de5ead73", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 151, "t": 1797215442.5990639}
+{"tipo": "paso_ok", "op": "op-de5ead73", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 152, "t": 1797215442.6529331}
+{"tipo": "paso_intento", "op": "op-de5ead73", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 153, "t": 1797215442.6555624}
+{"tipo": "paso_ok", "op": "op-de5ead73", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 154, "t": 1797215442.700112}
+{"tipo": "paso_intento", "op": "op-de5ead73", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 155, "t": 1797215442.7043638}
+{"tipo": "paso_ok", "op": "op-de5ead73", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 156, "t": 1797215442.7402644}
+{"tipo": "fin", "op": "op-de5ead73", "estado": "COMPLETADA", "seq": 157, "t": 1797215442.744673}
+{"tipo": "inicio", "op": "op-37a363db", "solicitante": "prueba", "recursos": ["r-3b0bce80", "r-3a204f38", "r-96d1012d"], "seq": 158, "t": 1797215442.8962703}
+{"tipo": "paso_intento", "op": "op-37a363db", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 159, "t": 1797215442.9013324}
+{"tipo": "paso_ok", "op": "op-37a363db", "paso": 0, "nombre": "bloquear la puerta", "seq": 160, "t": 1797215442.9573941}
+{"tipo": "paso_intento", "op": "op-37a363db", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 161, "t": 1797215442.9607215}
+{"tipo": "paso_ok", "op": "op-37a363db", "paso": 1, "nombre": "bloquear el mesón", "seq": 162, "t": 1797215443.027563}
+{"tipo": "paso_intento", "op": "op-37a363db", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 163, "t": 1797215443.0309947}
+{"tipo": "paso_ok", "op": "op-37a363db", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 164, "t": 1797215443.094618}
+{"tipo": "paso_intento", "op": "op-37a363db", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 165, "t": 1797215443.0975032}
+{"tipo": "paso_intento", "op": "op-37a363db", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 166, "t": 1797215443.7941647}
+{"tipo": "paso_ok", "op": "op-37a363db", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 167, "t": 1797215444.413331}
+{"tipo": "paso_intento", "op": "op-37a363db", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 168, "t": 1797215444.419744}
+{"tipo": "paso_ok", "op": "op-37a363db", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 169, "t": 1797215444.4494941}
+{"tipo": "fin", "op": "op-37a363db", "estado": "COMPLETADA", "seq": 170, "t": 1797215444.4549499}
+{"tipo": "inicio", "op": "op-e5ceecf3", "solicitante": "prueba", "recursos": ["r-10ef2d6a", "r-59f284c6", "r-a83beb60"], "seq": 171, "t": 1797215444.65781}
+{"tipo": "paso_intento", "op": "op-e5ceecf3", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 172, "t": 1797215444.6619525}
+{"tipo": "inicio", "op": "op-07d856c5", "solicitante": "prueba", "recursos": ["r-b2ffe40c", "r-be6993aa", "r-46658f0e"], "seq": 173, "t": 1797215444.7190564}
+{"tipo": "paso_intento", "op": "op-07d856c5", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 174, "t": 1797215444.7235405}
+{"tipo": "paso_ok", "op": "op-e5ceecf3", "paso": 0, "nombre": "bloquear la puerta", "seq": 175, "t": 1797215444.7428482}
+{"tipo": "paso_intento", "op": "op-e5ceecf3", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 176, "t": 1797215444.7466307}
+{"tipo": "inicio", "op": "op-3e499e21", "solicitante": "prueba", "recursos": ["r-889e04e6", "r-eb42e09e", "r-8534c063"], "seq": 177, "t": 1797215444.7508276}
+{"tipo": "paso_intento", "op": "op-3e499e21", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 178, "t": 1797215444.7534196}
+{"tipo": "inicio", "op": "op-b949eec8", "solicitante": "prueba", "recursos": ["r-94f1515a", "r-312fc6d9", "r-85ca24c8"], "seq": 179, "t": 1797215444.7835224}
+{"tipo": "paso_intento", "op": "op-b949eec8", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 180, "t": 1797215444.7881718}
+{"tipo": "paso_ok", "op": "op-07d856c5", "paso": 0, "nombre": "bloquear la puerta", "seq": 181, "t": 1797215444.8088286}
+{"tipo": "paso_ok", "op": "op-e5ceecf3", "paso": 1, "nombre": "bloquear el mesón", "seq": 182, "t": 1797215444.8142986}
+{"tipo": "paso_intento", "op": "op-07d856c5", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 183, "t": 1797215444.8200366}
+{"tipo": "inicio", "op": "op-95c4c5e4", "solicitante": "prueba", "recursos": ["r-6ba481b0", "r-29e37d17", "r-24c1fb62"], "seq": 184, "t": 1797215444.8246348}
+{"tipo": "paso_intento", "op": "op-e5ceecf3", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 185, "t": 1797215444.8291473}
+{"tipo": "paso_intento", "op": "op-95c4c5e4", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 186, "t": 1797215444.8339267}
+{"tipo": "paso_ok", "op": "op-3e499e21", "paso": 0, "nombre": "bloquear la puerta", "seq": 187, "t": 1797215444.837551}
+{"tipo": "paso_intento", "op": "op-3e499e21", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 188, "t": 1797215444.840943}
+{"tipo": "paso_ok", "op": "op-b949eec8", "paso": 0, "nombre": "bloquear la puerta", "seq": 189, "t": 1797215444.8616753}
+{"tipo": "paso_intento", "op": "op-b949eec8", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 190, "t": 1797215444.8644328}
+{"tipo": "paso_ok", "op": "op-07d856c5", "paso": 1, "nombre": "bloquear el mesón", "seq": 191, "t": 1797215444.868844}
+{"tipo": "paso_intento", "op": "op-07d856c5", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 192, "t": 1797215444.8707888}
+{"tipo": "inicio", "op": "op-ff633697", "solicitante": "prueba", "recursos": ["r-57e8e234", "r-a2d8ca8d", "r-6e3af5f0"], "seq": 193, "t": 1797215444.8741055}
+{"tipo": "paso_intento", "op": "op-ff633697", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 194, "t": 1797215444.8771076}
+{"tipo": "paso_ok", "op": "op-3e499e21", "paso": 1, "nombre": "bloquear el mesón", "seq": 195, "t": 1797215444.882378}
+{"tipo": "paso_intento", "op": "op-3e499e21", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 196, "t": 1797215444.8847454}
+{"tipo": "paso_ok", "op": "op-95c4c5e4", "paso": 0, "nombre": "bloquear la puerta", "seq": 197, "t": 1797215444.9075482}
+{"tipo": "inicio", "op": "op-2956a003", "solicitante": "prueba", "recursos": ["r-eafaffdf", "r-e1b7d185", "r-a7ef5c08"], "seq": 198, "t": 1797215444.9124656}
+{"tipo": "paso_intento", "op": "op-95c4c5e4", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 199, "t": 1797215444.9160285}
+{"tipo": "paso_ok", "op": "op-e5ceecf3", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 200, "t": 1797215444.919699}
+{"tipo": "paso_ok", "op": "op-b949eec8", "paso": 1, "nombre": "bloquear el mesón", "seq": 201, "t": 1797215444.9234698}
+{"tipo": "paso_intento", "op": "op-2956a003", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 202, "t": 1797215444.9263868}
+{"tipo": "paso_intento", "op": "op-e5ceecf3", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 203, "t": 1797215444.9296696}
+{"tipo": "paso_intento", "op": "op-b949eec8", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 204, "t": 1797215444.933063}
+{"tipo": "inicio", "op": "op-c9995e21", "solicitante": "prueba", "recursos": ["r-8aa4c343", "r-b0200dd6", "r-2039d75c"], "seq": 205, "t": 1797215444.9390879}
+{"tipo": "paso_intento", "op": "op-c9995e21", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 206, "t": 1797215444.9428241}
+{"tipo": "paso_ok", "op": "op-3e499e21", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 207, "t": 1797215444.9466326}
+{"tipo": "paso_intento", "op": "op-3e499e21", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 208, "t": 1797215444.9512975}
+{"tipo": "paso_ok", "op": "op-07d856c5", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 209, "t": 1797215444.9545252}
+{"tipo": "paso_ok", "op": "op-ff633697", "paso": 0, "nombre": "bloquear la puerta", "seq": 210, "t": 1797215444.9569824}
+{"tipo": "paso_intento", "op": "op-07d856c5", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 211, "t": 1797215444.9588442}
+{"tipo": "paso_intento", "op": "op-ff633697", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 212, "t": 1797215444.9613547}
+{"tipo": "paso_ok", "op": "op-95c4c5e4", "paso": 1, "nombre": "bloquear el mesón", "seq": 213, "t": 1797215444.964496}
+{"tipo": "paso_ok", "op": "op-e5ceecf3", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 214, "t": 1797215444.9669907}
+{"tipo": "paso_intento", "op": "op-95c4c5e4", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 215, "t": 1797215444.9695458}
+{"tipo": "paso_intento", "op": "op-e5ceecf3", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 216, "t": 1797215444.9720614}
+{"tipo": "paso_ok", "op": "op-3e499e21", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 217, "t": 1797215444.9800558}
+{"tipo": "paso_intento", "op": "op-3e499e21", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 218, "t": 1797215444.982776}
+{"tipo": "inicio", "op": "op-81e0d96f", "solicitante": "prueba", "recursos": ["r-5a009c0d", "r-1350d19b", "r-4be264ef"], "seq": 219, "t": 1797215444.9861417}
+{"tipo": "paso_intento", "op": "op-81e0d96f", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 220, "t": 1797215444.9914954}
+{"tipo": "paso_ok", "op": "op-b949eec8", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 221, "t": 1797215445.003977}
+{"tipo": "paso_ok", "op": "op-e5ceecf3", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 222, "t": 1797215445.0076046}
+{"tipo": "paso_intento", "op": "op-b949eec8", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 223, "t": 1797215445.0099275}
+{"tipo": "fin", "op": "op-e5ceecf3", "estado": "COMPLETADA", "seq": 224, "t": 1797215445.0135083}
+{"tipo": "paso_ok", "op": "op-07d856c5", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 225, "t": 1797215445.0160456}
+{"tipo": "paso_ok", "op": "op-3e499e21", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 226, "t": 1797215445.0207598}
+{"tipo": "paso_ok", "op": "op-2956a003", "paso": 0, "nombre": "bloquear la puerta", "seq": 227, "t": 1797215445.0239959}
+{"tipo": "paso_intento", "op": "op-07d856c5", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 228, "t": 1797215445.026197}
+{"tipo": "paso_intento", "op": "op-2956a003", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 229, "t": 1797215445.028903}
+{"tipo": "paso_ok", "op": "op-ff633697", "paso": 1, "nombre": "bloquear el mesón", "seq": 230, "t": 1797215445.0316415}
+{"tipo": "fin", "op": "op-3e499e21", "estado": "COMPLETADA", "seq": 231, "t": 1797215445.0356288}
+{"tipo": "paso_intento", "op": "op-ff633697", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 232, "t": 1797215445.0384293}
+{"tipo": "paso_ok", "op": "op-c9995e21", "paso": 0, "nombre": "bloquear la puerta", "seq": 233, "t": 1797215445.0406983}
+{"tipo": "paso_ok", "op": "op-95c4c5e4", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 234, "t": 1797215445.0438004}
+{"tipo": "paso_intento", "op": "op-c9995e21", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 235, "t": 1797215445.0465598}
+{"tipo": "paso_intento", "op": "op-95c4c5e4", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 236, "t": 1797215445.0497122}
+{"tipo": "paso_ok", "op": "op-b949eec8", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 237, "t": 1797215445.0524683}
+{"tipo": "paso_ok", "op": "op-07d856c5", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 238, "t": 1797215445.0548747}
+{"tipo": "paso_intento", "op": "op-b949eec8", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 239, "t": 1797215445.0566864}
+{"tipo": "fin", "op": "op-07d856c5", "estado": "COMPLETADA", "seq": 240, "t": 1797215445.0593705}
+{"tipo": "paso_ok", "op": "op-81e0d96f", "paso": 0, "nombre": "bloquear la puerta", "seq": 241, "t": 1797215445.0622742}
+{"tipo": "paso_intento", "op": "op-81e0d96f", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 242, "t": 1797215445.0643349}
+{"tipo": "paso_ok", "op": "op-2956a003", "paso": 1, "nombre": "bloquear el mesón", "seq": 243, "t": 1797215445.0700006}
+{"tipo": "paso_intento", "op": "op-2956a003", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 244, "t": 1797215445.0721147}
+{"tipo": "paso_ok", "op": "op-b949eec8", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 245, "t": 1797215445.0755613}
+{"tipo": "paso_ok", "op": "op-95c4c5e4", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 246, "t": 1797215445.077804}
+{"tipo": "fin", "op": "op-b949eec8", "estado": "COMPLETADA", "seq": 247, "t": 1797215445.0808516}
+{"tipo": "paso_intento", "op": "op-95c4c5e4", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 248, "t": 1797215445.0827873}
+{"tipo": "paso_ok", "op": "op-c9995e21", "paso": 1, "nombre": "bloquear el mesón", "seq": 249, "t": 1797215445.087109}
+{"tipo": "paso_intento", "op": "op-c9995e21", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 250, "t": 1797215445.0889244}
+{"tipo": "paso_ok", "op": "op-95c4c5e4", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 251, "t": 1797215445.0991066}
+{"tipo": "fin", "op": "op-95c4c5e4", "estado": "COMPLETADA", "seq": 252, "t": 1797215445.101405}
+{"tipo": "paso_ok", "op": "op-ff633697", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 253, "t": 1797215445.1073205}
+{"tipo": "paso_intento", "op": "op-ff633697", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 254, "t": 1797215445.1100361}
+{"tipo": "paso_ok", "op": "op-81e0d96f", "paso": 1, "nombre": "bloquear el mesón", "seq": 255, "t": 1797215445.1157808}
+{"tipo": "paso_intento", "op": "op-81e0d96f", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 256, "t": 1797215445.1177394}
+{"tipo": "paso_ok", "op": "op-2956a003", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 257, "t": 1797215445.1250978}
+{"tipo": "paso_intento", "op": "op-2956a003", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 258, "t": 1797215445.1270595}
+{"tipo": "paso_ok", "op": "op-ff633697", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 259, "t": 1797215445.1320765}
+{"tipo": "paso_intento", "op": "op-ff633697", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 260, "t": 1797215445.1340826}
+{"tipo": "paso_ok", "op": "op-2956a003", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 261, "t": 1797215445.1467505}
+{"tipo": "paso_intento", "op": "op-2956a003", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 262, "t": 1797215445.1487572}
+{"tipo": "paso_ok", "op": "op-c9995e21", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 263, "t": 1797215445.1515603}
+{"tipo": "paso_intento", "op": "op-c9995e21", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 264, "t": 1797215445.1540952}
+{"tipo": "paso_ok", "op": "op-2956a003", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 265, "t": 1797215445.165199}
+{"tipo": "fin", "op": "op-2956a003", "estado": "COMPLETADA", "seq": 266, "t": 1797215445.1678073}
+{"tipo": "paso_ok", "op": "op-ff633697", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 267, "t": 1797215445.170374}
+{"tipo": "paso_ok", "op": "op-81e0d96f", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 268, "t": 1797215445.1727822}
+{"tipo": "fin", "op": "op-ff633697", "estado": "COMPLETADA", "seq": 269, "t": 1797215445.1755862}
+{"tipo": "paso_intento", "op": "op-81e0d96f", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 270, "t": 1797215445.1780744}
+{"tipo": "paso_ok", "op": "op-c9995e21", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 271, "t": 1797215445.1807241}
+{"tipo": "paso_intento", "op": "op-c9995e21", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 272, "t": 1797215445.1830277}
+{"tipo": "paso_ok", "op": "op-c9995e21", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 273, "t": 1797215445.1999056}
+{"tipo": "fin", "op": "op-c9995e21", "estado": "COMPLETADA", "seq": 274, "t": 1797215445.2023945}
+{"tipo": "paso_ok", "op": "op-81e0d96f", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 275, "t": 1797215445.219128}
+{"tipo": "paso_intento", "op": "op-81e0d96f", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 276, "t": 1797215445.2211585}
+{"tipo": "paso_ok", "op": "op-81e0d96f", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 277, "t": 1797215445.2475724}
+{"tipo": "fin", "op": "op-81e0d96f", "estado": "COMPLETADA", "seq": 278, "t": 1797215445.2501063}
+{"tipo": "inicio", "op": "op-f3cb5311", "solicitante": "prueba", "recursos": ["r-1c03f691", "r-162884e2", "r-227c65b2"], "seq": 279, "t": 1797215445.5038354}
+{"tipo": "paso_intento", "op": "op-f3cb5311", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 280, "t": 1797215445.5113688}
+{"tipo": "inicio", "op": "op-6d7ea4a1", "solicitante": "prueba", "recursos": ["r-a4a698c7", "r-e7e06862", "r-1f9339d2"], "seq": 281, "t": 1797215445.5472574}
+{"tipo": "paso_intento", "op": "op-6d7ea4a1", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 282, "t": 1797215445.55172}
+{"tipo": "paso_ok", "op": "op-f3cb5311", "paso": 0, "nombre": "bloquear la puerta", "seq": 283, "t": 1797215445.575349}
+{"tipo": "paso_intento", "op": "op-f3cb5311", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 284, "t": 1797215445.5786004}
+{"tipo": "inicio", "op": "op-dab80b01", "solicitante": "prueba", "recursos": ["r-173db226", "r-0d0f4d24", "r-390403e1"], "seq": 285, "t": 1797215445.5958436}
+{"tipo": "paso_intento", "op": "op-dab80b01", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 286, "t": 1797215445.601319}
+{"tipo": "paso_ok", "op": "op-6d7ea4a1", "paso": 0, "nombre": "bloquear la puerta", "seq": 287, "t": 1797215445.6356385}
+{"tipo": "paso_ok", "op": "op-f3cb5311", "paso": 1, "nombre": "bloquear el mesón", "seq": 288, "t": 1797215445.6401527}
+{"tipo": "paso_intento", "op": "op-6d7ea4a1", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 289, "t": 1797215445.6446533}
+{"tipo": "paso_intento", "op": "op-f3cb5311", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 290, "t": 1797215445.6504843}
+{"tipo": "inicio", "op": "op-1d7ec651", "solicitante": "prueba", "recursos": ["r-ab6e5719", "r-bf1d27bb", "r-fff040e6"], "seq": 291, "t": 1797215445.6562455}
+{"tipo": "paso_intento", "op": "op-1d7ec651", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 292, "t": 1797215445.6601148}
+{"tipo": "inicio", "op": "op-b40dc86e", "solicitante": "prueba", "recursos": ["r-0a9f7b47", "r-3ccd2def", "r-47bc2a0d"], "seq": 293, "t": 1797215445.672138}
+{"tipo": "paso_ok", "op": "op-dab80b01", "paso": 0, "nombre": "bloquear la puerta", "seq": 294, "t": 1797215445.6761627}
+{"tipo": "paso_intento", "op": "op-b40dc86e", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 295, "t": 1797215445.6803946}
+{"tipo": "paso_intento", "op": "op-dab80b01", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 296, "t": 1797215445.6840613}
+{"tipo": "paso_ok", "op": "op-6d7ea4a1", "paso": 1, "nombre": "bloquear el mesón", "seq": 297, "t": 1797215445.6927056}
+{"tipo": "paso_intento", "op": "op-6d7ea4a1", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 298, "t": 1797215445.6963599}
+{"tipo": "paso_ok", "op": "op-f3cb5311", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 299, "t": 1797215445.7043118}
+{"tipo": "paso_intento", "op": "op-f3cb5311", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 300, "t": 1797215445.7068768}
+{"tipo": "paso_ok", "op": "op-1d7ec651", "paso": 0, "nombre": "bloquear la puerta", "seq": 301, "t": 1797215445.7159948}
+{"tipo": "paso_intento", "op": "op-1d7ec651", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 302, "t": 1797215445.7189474}
+{"tipo": "paso_ok", "op": "op-b40dc86e", "paso": 0, "nombre": "bloquear la puerta", "seq": 303, "t": 1797215445.735209}
+{"tipo": "inicio", "op": "op-51c0992c", "solicitante": "prueba", "recursos": ["r-916bb1b2", "r-21a25c5f", "r-f7979a99"], "seq": 304, "t": 1797215445.7380276}
+{"tipo": "paso_intento", "op": "op-b40dc86e", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 305, "t": 1797215445.7402117}
+{"tipo": "paso_ok", "op": "op-dab80b01", "paso": 1, "nombre": "bloquear el mesón", "seq": 306, "t": 1797215445.7427173}
+{"tipo": "paso_intento", "op": "op-51c0992c", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 307, "t": 1797215445.7451138}
+{"tipo": "paso_intento", "op": "op-dab80b01", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 308, "t": 1797215445.748809}
+{"tipo": "paso_ok", "op": "op-6d7ea4a1", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 309, "t": 1797215445.7518826}
+{"tipo": "paso_ok", "op": "op-f3cb5311", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 310, "t": 1797215445.7544622}
+{"tipo": "paso_intento", "op": "op-6d7ea4a1", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 311, "t": 1797215445.7567132}
+{"tipo": "paso_intento", "op": "op-f3cb5311", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 312, "t": 1797215445.759493}
+{"tipo": "paso_ok", "op": "op-1d7ec651", "paso": 1, "nombre": "bloquear el mesón", "seq": 313, "t": 1797215445.762471}
+{"tipo": "paso_intento", "op": "op-1d7ec651", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 314, "t": 1797215445.764624}
+{"tipo": "paso_ok", "op": "op-6d7ea4a1", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 315, "t": 1797215445.776601}
+{"tipo": "paso_intento", "op": "op-6d7ea4a1", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 316, "t": 1797215445.7792451}
+{"tipo": "paso_ok", "op": "op-51c0992c", "paso": 0, "nombre": "bloquear la puerta", "seq": 317, "t": 1797215445.795316}
+{"tipo": "inicio", "op": "op-c370fe50", "solicitante": "prueba", "recursos": ["r-2d96d98c", "r-a4e4dfb8", "r-43866558"], "seq": 318, "t": 1797215445.7985015}
+{"tipo": "paso_intento", "op": "op-51c0992c", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 319, "t": 1797215445.8010411}
+{"tipo": "paso_ok", "op": "op-f3cb5311", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 320, "t": 1797215445.8049297}
+{"tipo": "paso_intento", "op": "op-c370fe50", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 321, "t": 1797215445.8076353}
+{"tipo": "paso_ok", "op": "op-dab80b01", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 322, "t": 1797215445.8104036}
+{"tipo": "paso_ok", "op": "op-b40dc86e", "paso": 1, "nombre": "bloquear el mesón", "seq": 323, "t": 1797215445.8127148}
+{"tipo": "paso_intento", "op": "op-dab80b01", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 324, "t": 1797215445.815406}
+{"tipo": "fin", "op": "op-f3cb5311", "estado": "COMPLETADA", "seq": 325, "t": 1797215445.8186197}
+{"tipo": "paso_ok", "op": "op-6d7ea4a1", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 326, "t": 1797215445.8221812}
+{"tipo": "paso_intento", "op": "op-b40dc86e", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 327, "t": 1797215445.8245552}
+{"tipo": "fin", "op": "op-6d7ea4a1", "estado": "COMPLETADA", "seq": 328, "t": 1797215445.8271012}
+{"tipo": "paso_ok", "op": "op-1d7ec651", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 329, "t": 1797215445.829482}
+{"tipo": "paso_intento", "op": "op-1d7ec651", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 330, "t": 1797215445.8316805}
+{"tipo": "inicio", "op": "op-fd2e0c35", "solicitante": "prueba", "recursos": ["r-e7badbd5", "r-eff6f866", "r-fc1f0a96"], "seq": 331, "t": 1797215445.8356907}
+{"tipo": "paso_intento", "op": "op-fd2e0c35", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 332, "t": 1797215445.8388054}
+{"tipo": "inicio", "op": "op-9e906234", "solicitante": "prueba", "recursos": ["r-2ce997a2", "r-3a36192f", "r-a625093d"], "seq": 333, "t": 1797215445.8484313}
+{"tipo": "paso_ok", "op": "op-dab80b01", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 334, "t": 1797215445.8517256}
+{"tipo": "paso_intento", "op": "op-dab80b01", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 335, "t": 1797215445.8543098}
+{"tipo": "paso_intento", "op": "op-9e906234", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 336, "t": 1797215445.8569946}
+{"tipo": "paso_ok", "op": "op-51c0992c", "paso": 1, "nombre": "bloquear el mesón", "seq": 337, "t": 1797215445.8649294}
+{"tipo": "paso_intento", "op": "op-51c0992c", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 338, "t": 1797215445.8687036}
+{"tipo": "paso_ok", "op": "op-c370fe50", "paso": 0, "nombre": "bloquear la puerta", "seq": 339, "t": 1797215445.8731382}
+{"tipo": "paso_intento", "op": "op-c370fe50", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 340, "t": 1797215445.875713}
+{"tipo": "paso_ok", "op": "op-dab80b01", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 341, "t": 1797215445.8803365}
+{"tipo": "fin", "op": "op-dab80b01", "estado": "COMPLETADA", "seq": 342, "t": 1797215445.8830047}
+{"tipo": "paso_ok", "op": "op-1d7ec651", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 343, "t": 1797215445.8857343}
+{"tipo": "paso_intento", "op": "op-1d7ec651", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 344, "t": 1797215445.8882794}
+{"tipo": "inicio", "op": "op-54c7e24a", "solicitante": "prueba", "recursos": ["r-77ef273f", "r-45322433", "r-5db89be7"], "seq": 345, "t": 1797215445.8908374}
+{"tipo": "paso_ok", "op": "op-b40dc86e", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 346, "t": 1797215445.8932712}
+{"tipo": "paso_intento", "op": "op-54c7e24a", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 347, "t": 1797215445.8961036}
+{"tipo": "paso_intento", "op": "op-b40dc86e", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 348, "t": 1797215445.8985834}
+{"tipo": "paso_ok", "op": "op-1d7ec651", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 349, "t": 1797215445.9055796}
+{"tipo": "fin", "op": "op-1d7ec651", "estado": "COMPLETADA", "seq": 350, "t": 1797215445.907746}
+{"tipo": "paso_ok", "op": "op-fd2e0c35", "paso": 0, "nombre": "bloquear la puerta", "seq": 351, "t": 1797215445.918445}
+{"tipo": "paso_intento", "op": "op-fd2e0c35", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 352, "t": 1797215445.9203594}
+{"tipo": "paso_ok", "op": "op-9e906234", "paso": 0, "nombre": "bloquear la puerta", "seq": 353, "t": 1797215445.9264028}
+{"tipo": "paso_ok", "op": "op-c370fe50", "paso": 1, "nombre": "bloquear el mesón", "seq": 354, "t": 1797215445.9294627}
+{"tipo": "paso_intento", "op": "op-9e906234", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 355, "t": 1797215445.9314988}
+{"tipo": "paso_intento", "op": "op-c370fe50", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 356, "t": 1797215445.9345849}
+{"tipo": "paso_ok", "op": "op-51c0992c", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 357, "t": 1797215445.937633}
+{"tipo": "inicio", "op": "op-7ec95546", "solicitante": "prueba", "recursos": ["r-f5a869b3", "r-c0b7ce82", "r-3df8224e"], "seq": 358, "t": 1797215445.9398837}
+{"tipo": "paso_ok", "op": "op-b40dc86e", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 359, "t": 1797215445.9422781}
+{"tipo": "paso_intento", "op": "op-51c0992c", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 360, "t": 1797215445.9444962}
+{"tipo": "paso_intento", "op": "op-7ec95546", "paso": 0, "nombre": "bloquear la puerta", "intento": 1, "seq": 361, "t": 1797215445.947812}
+{"tipo": "paso_intento", "op": "op-b40dc86e", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 362, "t": 1797215445.951413}
+{"tipo": "paso_ok", "op": "op-54c7e24a", "paso": 0, "nombre": "bloquear la puerta", "seq": 363, "t": 1797215445.9542482}
+{"tipo": "paso_intento", "op": "op-54c7e24a", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 364, "t": 1797215445.9565887}
+{"tipo": "paso_ok", "op": "op-fd2e0c35", "paso": 1, "nombre": "bloquear el mesón", "seq": 365, "t": 1797215445.9620337}
+{"tipo": "paso_intento", "op": "op-fd2e0c35", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 366, "t": 1797215445.964963}
+{"tipo": "paso_ok", "op": "op-51c0992c", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 367, "t": 1797215445.9691496}
+{"tipo": "paso_intento", "op": "op-51c0992c", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 368, "t": 1797215445.9714222}
+{"tipo": "paso_ok", "op": "op-b40dc86e", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 369, "t": 1797215445.9740753}
+{"tipo": "paso_ok", "op": "op-9e906234", "paso": 1, "nombre": "bloquear el mesón", "seq": 370, "t": 1797215445.9767418}
+{"tipo": "fin", "op": "op-b40dc86e", "estado": "COMPLETADA", "seq": 371, "t": 1797215445.9793136}
+{"tipo": "paso_intento", "op": "op-9e906234", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 372, "t": 1797215445.9828305}
+{"tipo": "paso_ok", "op": "op-51c0992c", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 373, "t": 1797215445.990816}
+{"tipo": "fin", "op": "op-51c0992c", "estado": "COMPLETADA", "seq": 374, "t": 1797215445.9937925}
+{"tipo": "paso_ok", "op": "op-c370fe50", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 375, "t": 1797215445.9996705}
+{"tipo": "paso_intento", "op": "op-c370fe50", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 376, "t": 1797215446.0026565}
+{"tipo": "paso_ok", "op": "op-54c7e24a", "paso": 1, "nombre": "bloquear el mesón", "seq": 377, "t": 1797215446.0064054}
+{"tipo": "paso_ok", "op": "op-7ec95546", "paso": 0, "nombre": "bloquear la puerta", "seq": 378, "t": 1797215446.0090458}
+{"tipo": "paso_intento", "op": "op-54c7e24a", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 379, "t": 1797215446.0116148}
+{"tipo": "paso_intento", "op": "op-7ec95546", "paso": 1, "nombre": "bloquear el mesón", "intento": 1, "seq": 380, "t": 1797215446.0146549}
+{"tipo": "paso_ok", "op": "op-fd2e0c35", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 381, "t": 1797215446.0193639}
+{"tipo": "paso_intento", "op": "op-fd2e0c35", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 382, "t": 1797215446.0214474}
+{"tipo": "paso_ok", "op": "op-c370fe50", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 383, "t": 1797215446.028196}
+{"tipo": "paso_intento", "op": "op-c370fe50", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 384, "t": 1797215446.0300915}
+{"tipo": "paso_ok", "op": "op-9e906234", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 385, "t": 1797215446.037441}
+{"tipo": "paso_intento", "op": "op-9e906234", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 386, "t": 1797215446.0393467}
+{"tipo": "paso_ok", "op": "op-7ec95546", "paso": 1, "nombre": "bloquear el mesón", "seq": 387, "t": 1797215446.0547745}
+{"tipo": "paso_intento", "op": "op-7ec95546", "paso": 2, "nombre": "bloquear el bus de pista", "intento": 1, "seq": 388, "t": 1797215446.0576096}
+{"tipo": "paso_ok", "op": "op-c370fe50", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 389, "t": 1797215446.0611}
+{"tipo": "paso_ok", "op": "op-9e906234", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 390, "t": 1797215446.0649536}
+{"tipo": "fin", "op": "op-c370fe50", "estado": "COMPLETADA", "seq": 391, "t": 1797215446.0688531}
+{"tipo": "paso_intento", "op": "op-9e906234", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 392, "t": 1797215446.0721152}
+{"tipo": "paso_ok", "op": "op-fd2e0c35", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 393, "t": 1797215446.0746908}
+{"tipo": "paso_ok", "op": "op-54c7e24a", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 394, "t": 1797215446.0769136}
+{"tipo": "paso_intento", "op": "op-fd2e0c35", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 395, "t": 1797215446.0791643}
+{"tipo": "paso_intento", "op": "op-54c7e24a", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 396, "t": 1797215446.0809538}
+{"tipo": "paso_ok", "op": "op-9e906234", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 397, "t": 1797215446.089438}
+{"tipo": "fin", "op": "op-9e906234", "estado": "COMPLETADA", "seq": 398, "t": 1797215446.0945747}
+{"tipo": "paso_ok", "op": "op-54c7e24a", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 399, "t": 1797215446.105426}
+{"tipo": "paso_ok", "op": "op-fd2e0c35", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 400, "t": 1797215446.1087894}
+{"tipo": "paso_intento", "op": "op-54c7e24a", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 401, "t": 1797215446.1120148}
+{"tipo": "fin", "op": "op-fd2e0c35", "estado": "COMPLETADA", "seq": 402, "t": 1797215446.116571}
+{"tipo": "paso_ok", "op": "op-7ec95546", "paso": 2, "nombre": "bloquear el bus de pista", "seq": 403, "t": 1797215446.1198049}
+{"tipo": "paso_intento", "op": "op-7ec95546", "paso": 3, "nombre": "confirmar la operación (pivote)", "intento": 1, "seq": 404, "t": 1797215446.122302}
+{"tipo": "paso_ok", "op": "op-7ec95546", "paso": 3, "nombre": "confirmar la operación (pivote)", "seq": 405, "t": 1797215446.142088}
+{"tipo": "paso_intento", "op": "op-7ec95546", "paso": 4, "nombre": "notificar a los pasajeros", "intento": 1, "seq": 406, "t": 1797215446.1443813}
+{"tipo": "paso_ok", "op": "op-54c7e24a", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 407, "t": 1797215446.152366}
+{"tipo": "fin", "op": "op-54c7e24a", "estado": "COMPLETADA", "seq": 408, "t": 1797215446.1560376}
+{"tipo": "paso_ok", "op": "op-7ec95546", "paso": 4, "nombre": "notificar a los pasajeros", "seq": 409, "t": 1797215446.185159}
+{"tipo": "fin", "op": "op-7ec95546", "estado": "COMPLETADA", "seq": 410, "t": 1797215446.189147}

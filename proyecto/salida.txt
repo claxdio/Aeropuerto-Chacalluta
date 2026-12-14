@@ -1,4 +1,4 @@
-Verificacion de Aeropuerto Chacalluta: preparación de un vuelo  (2026-12-13 01:49:31)
+Verificacion de Aeropuerto Chacalluta: preparación de un vuelo  (2026-12-13 23:30:28)
 OK    01 todo responde /salud
 OK    02 el gateway rechaza sin clave (401)
 OK    03 el gateway valida el cuerpo (400)
